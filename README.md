@@ -35,7 +35,7 @@
 #### 🔬 Selected Research
 
 **[MoBack](https://github.com/Orange-3DV-Team/MoBack) — arXiv 2026**<br/>
-*Co-first author*
+*First author*
 
 Unified end-to-end video background replacement with text, background-image, and keyframe guidance.
 

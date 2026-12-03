@@ -34,6 +34,15 @@
 
 #### 🔬 Selected Research
 
+**[MoBack](https://github.com/Orange-3DV-Team/MoBack) — arXiv 2026**<br/>
+*Co-first author*
+
+Unified end-to-end video background replacement with text, background-image, and keyframe guidance.
+
+[Paper](https://arxiv.org/abs/2612.03507) · [Project](https://orange-3dv-team.github.io/MoBack/) · [Weights](https://huggingface.co/ShaoDingBao/MoBack-Turbo) · [ComfyUI](https://registry.comfy.org/publishers/shaodingbao/nodes/moback-turbo)
+
+<br/>
+
 **[InstructVVT](https://github.com/ShaoDingBao/InstructVVT) — NeurIPS 2026**<br/>
 *First author*
 
@@ -65,6 +74,8 @@ A large-scale triplet dataset and a coarse-mask DiT baseline for in-the-wild vid
 
   <p>
     <a href="mailto:522024710012@smail.nju.edu.cn">Email</a>
+    ·
+    <a href="https://orange-3dv-team.github.io/MoBack/">MoBack</a>
     ·
     <a href="https://shaodingbao.github.io/InstructVVT/">InstructVVT</a>
     ·
